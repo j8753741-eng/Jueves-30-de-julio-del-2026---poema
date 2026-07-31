@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>✦ DONDE LA NOCHE DESCUBRIÓ QUE EL INFINITO CABÍA COMPLETO EN TU SONRISA ✦</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:
+radial-gradient(circle at top,#25335e 0%,#121a39 30%,#080b1b 60%,#04040b 100%);
+
+overflow-x:hidden;
+font-family:'Cormorant Garamond',serif;
+color:#fdf9ff;
+min-height:100vh;
+
+}
+
+/* Fondo dinámico */
+
+body::before{
+
+content:"";
+position:fixed;
+inset:0;
+
+background:
+radial-gradient(circle,#ffffffaa 1px,transparent 1.5px);
+
+background-size:80px 80px;
+
+opacity:.35;
+
+animation:starsMove 120s linear infinite;
+
+pointer-events:none;
+
+}
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+width:140vw;
+height:140vw;
+
+left:-20vw;
+top:-20vw;
+
+background:
+radial-gradient(circle,#8c7dff22,transparent 55%),
+radial-gradient(circle,#ff8ad822,transparent 65%),
+radial-gradient(circle,#74c8ff18,transparent 70%);
+
+filter:blur(90px);
+
+animation:aurora 18s ease-in-out infinite alternate;
+
+pointer-events:none;
+
+}
+
+@keyframes aurora{
+
+0%{
+
+transform:
+rotate(0deg)
+scale(1);
+
+}
+
+100%{
+
+transform:
+rotate(8deg)
+scale(1.15);
+
+}
+
+}
+
+@keyframes starsMove{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-250px);
+
+}
+
+}
+
+/* Partículas */
+
+#particles{
+
+position:fixed;
+inset:0;
+overflow:hidden;
+pointer-events:none;
+
+}
+
+.star{
+
+position:absolute;
+
+width:3px;
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+opacity:.8;
+
+animation:blink linear infinite;
+
+}
+
+@keyframes blink{
+
+0%,100%{
+
+opacity:.15;
+transform:scale(.6);
+
+}
+
+50%{
+
+opacity:1;
+transform:scale(1.6);
+
+}
+
+}
+
+/* Contenedor */
+
+.wrapper{
+
+width:min(900px,92%);
+margin:auto;
+
+padding:70px 0 120px;
+
+position:relative;
+
+z-index:10;
+
+}
+
+/* Encabezado */
+
+.hero{
+
+text-align:center;
+
+padding:50px 35px;
+
+border-radius:35px;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(14px);
+
+border:1px solid rgba(255,255,255,.12);
+
+box-shadow:
+
+0 0 50px rgba(145,126,255,.15);
+
+margin-bottom:70px;
+
+animation:fadeDown 2s;
+
+}
+
+.hero h1{
+
+font-family:'Cinzel',serif;
+
+font-size:2.2rem;
+
+font-weight:700;
+
+line-height:1.5;
+
+color:white;
+
+letter-spacing:2px;
+
+text-shadow:
+
+0 0 18px rgba(255,255,255,.25);
+
+}
+
+.hero .date{
+
+margin-top:18px;
+
+font-size:1.2rem;
+
+letter-spacing:2px;
+
+color:#d6d3ff;
+
+}
+
+.hero .subtitle{
+
+margin-top:30px;
+
+font-size:1.5rem;
+
+font-style:italic;
+
+color:#ffffff;
+
+opacity:.95;
+
+}
+
+/* Versos */
+
+.poem{
+
+display:flex;
+
+flex-direction:column;
+
+gap:42px;
+
+}
+
+.verse{
+
+padding:35px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.045);
+
+border:1px solid rgba(255,255,255,.09);
+
+backdrop-filter:blur(12px);
+
+box-shadow:
+
+0 10px 35px rgba(0,0,0,.25);
+
+opacity:0;
+
+transform:translateY(80px);
+
+transition:1.4s;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.verse.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+.verse::before{
+
+content:"✦";
+
+position:absolute;
+
+top:18px;
+right:22px;
+
+font-size:1.2rem;
+
+color:#ffe8a6;
+
+opacity:.7;
+
+animation:pulse 4s infinite;
+
+}
+
+@keyframes pulse{
+
+50%{
+
+transform:scale(1.4);
+
+opacity:1;
+
+}
+
+}
+
+.verse p{
+
+font-size:1.7rem;
+
+line-height:2.15;
+
+text-align:center;
+
+color:#fcfcff;
+
+}
+
+/* Separadores */
+
+.separator{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:20px;
+
+margin:15px 0;
+
+color:#ffe8a6;
+
+font-size:1.2rem;
+
+letter-spacing:5px;
+
+}
+
+.separator::before,
+.separator::after{
+
+content:"";
+
+height:1px;
+width:100px;
+
+background:linear-gradient(to right,transparent,#ffe8a6,transparent);
+
+}
+
+/* Botón flotante */
+
+.love-button{
+
+position:fixed;
+
+right:25px;
+bottom:25px;
+
+width:70px;
+height:70px;
+
+border-radius:50%;
+
+border:none;
+
+cursor:pointer;
+
+font-size:28px;
+
+background:
+
+linear-gradient(145deg,#ff80bf,#ae7cff);
+
+color:white;
+
+box-shadow:
+
+0 0 30px rgba(255,130,190,.55);
+
+transition:.4s;
+
+z-index:50;
+
+}
+
+.love-button:hover{
+
+transform:scale(1.15);
+
+}
+
+/* Corazones */
+
+#hearts{
+
+position:fixed;
+inset:0;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:60;
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:22px;
+
+animation:floatHeart 6s linear forwards;
+
+opacity:.9;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+
+transform:
+translateY(0)
+scale(.7);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(-650px)
+scale(1.6)
+rotate(25deg);
+
+opacity:0;
+
+}
+
+}
+
+/* Animaciones */
+
+@keyframes fadeDown{
+
+from{
+
+opacity:0;
+transform:translateY(-70px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:1.45rem;
+
+}
+
+.hero .subtitle{
+
+font-size:1.2rem;
+
+}
+
+.verse{
+
+padding:28px;
+
+}
+
+.verse p{
+
+font-size:1.38rem;
+
+line-height:2;
+
+}
+
+.separator::before,
+.separator::after{
+
+width:55px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<div id="hearts"></div>
+
+<button class="love-button" id="loveBtn">❤</button>
+
+<div class="wrapper">
+
+<header class="hero">
+
+<h1>
+
+✦ DONDE LA NOCHE DESCUBRIÓ QUE EL INFINITO CABÍA COMPLETO EN TU SONRISA ✦
+
+</h1>
+
+<div class="date">
+
+Jueves, 30 de julio del 2026 • Por la noche
+
+</div>
+
+<div class="subtitle">
+
+Para mi Constelación Eterna
+
+</div>
+
+</header>
+
+<section class="poem">
+
+<div class="verse">
+
+<p>
+
+Esta noche el cielo parece más inmenso que nunca,
+pero aun así no consigue parecerse a la inmensidad
+del amor que vive dentro de mi pecho
+cada vez que pienso en ti.
+
+</p>
+
+</div>
+
+<div class="separator">
+
+✦ ✦ ✦
+
+</div>
+
+<div class="verse">
+
+<p>
+
+Hay noches en las que las estrellas brillan.
+
+Hay noches en las que la luna gobierna el silencio.
+
+Pero esta...
+
+es distinta.
+
+Porque mi corazón decidió escribir tu nombre
+sobre cada uno de sus latidos,
+para que ni el universo,
+ni el tiempo,
+ni la eternidad
+pudieran olvidarlo jamás.
+
+</p>
+
+</div>
+
+<div class="separator">
+
+☾ ✦ ☾
+
+</div>
+
+<div class="verse">
+
+<p>
+
+A veces intento imaginar
+cómo era mi vida antes de encontrarte...
+
+y siempre descubro la misma respuesta.
+
+Era un cielo sin constelaciones.
+
+Era un amanecer sin luz.
+
+Era un corazón...
+
+esperando conocerte.
+
+</p>
+
+</div>
+
+<div class="separator">
+
+✦ 🤍 ✦
+
+</div>
+
+<div class="verse">
+
+<p>
+
+Porque tú no llegaste solamente
+para hacerme feliz.
+
+Llegaste para enseñarle a mi alma
+que existía una manera de amar
+tan inmensa,
+tan pura
+y tan eterna,
+que incluso el tiempo
+se detendría unos segundos
+solamente para contemplarla.
+
+</p>
+
+</div>
+
+<div class="separator">
+
+✦ ✦ ✦
+
+</div>
+
+<div class="verse">
+
+<p>
+
+Hoy solamente quiero confesarte algo...
+
+No existe un solo rincón de mí
+que no lleve tu nombre.
+
+Mis pensamientos...
+
+llevan tu voz.
+
+Mis sueños...
+
+llevan tus ojos.
+
+Mi tranquilidad...
+
+lleva tu abrazo.
+
+Y mi futuro...
+
+lleva tu mano
+sosteniendo la mía.
+
+</p>
+
+  </div>
+
+          <div class="separator">
+            <span>✦</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Si alguna vez el universo me preguntara
+cuál fue el milagro más grande
+que mis ojos tuvieron el privilegio de conocer,
+
+no señalaría una estrella.
+
+No señalaría un amanecer.
+
+No señalaría el inmenso océano.
+
+Te señalaría a ti.
+
+Porque entre millones de historias,
+apareció una mujer capaz
+de convertir mis días más sencillos
+en recuerdos que quisiera volver a vivir
+una y otra vez.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>☾</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Esta noche quisiera abrazarte
+tan fuerte,
+que el mundo desapareciera
+alrededor de nosotros.
+
+Esconder tu cabeza sobre mi pecho,
+escuchar lentamente tu respiración
+y descubrir que existe una paz
+que solamente nace
+cuando tú estás entre mis brazos.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>✦</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Quisiera acariciar lentamente tu cabello...
+
+besar tu frente...
+
+cerrar los ojos...
+
+y decirte muy bajito,
+
+que no importa cuántos años pasen,
+
+seguiré enamorándome de ti
+
+con la misma intensidad...
+
+o quizá,
+
+con una mucho más grande.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>♡</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Porque contigo sucede algo
+que todavía no logro explicar.
+
+Mientras más te conozco...
+
+más te admiro.
+
+Mientras más te admiro...
+
+más te amo.
+
+Y mientras más te amo...
+
+más imposible me parece
+imaginar una vida
+donde no estés tú.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>✦</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Hay personas que dicen
+que el amor cambia con el tiempo.
+
+Yo pienso diferente.
+
+Creo que el amor verdadero
+aprende nuevas maneras
+de crecer.
+
+Y el mío contigo
+ya olvidó lo que significa
+tener límites.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>☾</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Cada conversación contigo
+
+se convierte
+en uno de mis recuerdos favoritos.
+
+Cada sonrisa tuya
+
+enciende lugares de mi alma
+que ni siquiera sabía
+que existían.
+
+Cada mirada tuya
+
+es capaz de hacer
+que todo el ruido del mundo
+desaparezca.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>✦</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Eres esa paz
+
+que nunca había encontrado.
+
+Ese refugio
+
+donde mi corazón
+deja de tener miedo.
+
+Ese hogar
+
+que no está construido
+con paredes,
+
+sino con abrazos,
+
+confianza,
+
+complicidad,
+
+y millones de sueños
+que quiero seguir viviendo
+a tu lado.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>♡</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Esta noche
+quiero prometerte algo.
+
+Prometo seguir eligiéndote
+incluso cuando lleguen
+los días difíciles.
+
+Prometo admirarte
+cuando tú misma olvides
+lo maravillosa que eres.
+
+Prometo cuidar tus lágrimas
+como si fueran
+el tesoro más valioso
+del universo.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>✦</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Prometo celebrar
+cada una de tus victorias
+como si fueran mías.
+
+Prometo sostener tu mano
+cuando el camino
+parezca complicado.
+
+Y prometo seguir construyendo
+contigo
+
+un amor que jamás dependa
+de la suerte,
+
+sino de nuestra decisión
+de elegirnos
+todos los días.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>☾ ✦ ☾</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Si pudiera regalarte
+algo más grande
+que el universo...
+
+lo haría.
+
+Si pudiera detener el tiempo
+para que esta noche
+jamás terminara...
+
+también lo haría.
+
+Si pudiera escribir tu nombre
+sobre cada estrella,
+hasta llenar el cielo entero
+con la inmensidad de lo que siento por ti...
+
+no descansaría
+hasta conseguirlo.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>✦</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Pero como existen regalos
+que ningún ser humano puede entregar...
+
+yo te doy
+lo único que realmente me pertenece.
+
+Mi corazón.
+
+Ese corazón
+que aprendió que su lugar favorito
+siempre será
+donde estés tú.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>♡</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Y si algún día
+nuestras vidas llegan a llenarse
+de canas,
+
+de recuerdos,
+
+de fotografías,
+
+de historias que contaremos sonriendo...
+
+quiero seguir mirándote
+exactamente igual que hoy.
+
+Con los ojos
+de un hombre profundamente enamorado
+de la mujer
+más maravillosa
+que el destino decidió poner
+frente a él.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>☾</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Porque tú
+no eres solamente
+el amor de mis días felices.
+
+También eres
+la fuerza
+de los días difíciles.
+
+La esperanza
+de cada mañana.
+
+La tranquilidad
+de todas mis noches.
+
+La ilusión
+de mi futuro.
+
+Y el sueño más hermoso
+que la realidad
+ha decidido regalarme.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>✦</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Así que esta noche...
+
+mientras las estrellas
+guardan silencio,
+
+mientras la luna
+acaricia el cielo,
+
+quiero que recuerdes
+una sola cosa.
+
+No importa
+cuántas noches existan.
+
+No importa
+cuántos amaneceres lleguen.
+
+No importa
+cuánto cambie el mundo.
+
+Siempre habrá un corazón
+pronunciando tu nombre
+con la misma emoción
+del primer día.
+
+            </p>
+        </div>
+
+        <div class="separator">
+            <span>∞</span>
+        </div>
+
+        <div class="verse">
+            <p>
+
+Ese corazón
+será siempre el mío.
+
+Y mientras continúe latiendo...
+
+seguirá encontrando en ti
+el motivo más hermoso
+para creer
+que el amor verdadero
+sí existe.
+
+Buenas noches...
+
+mi Constelación Eterna.
+
+Que la luna
+abrace tus sueños.
+
+Que las estrellas
+custodien tu descanso.
+
+Y que, mientras cierras los ojos,
+
+puedas sentir
+que en algún lugar
+bajo este mismo cielo,
+
+hay un corazón
+que vive inmensamente enamorado de ti,
+
+soñando con el instante
+en que vuelva a abrazarte,
+
+para recordarte,
+una vez más,
+
+que eres
+el amor más extraordinario
+que la vida
+pudo regalarme.
+
+❤️
+
+            </p>
+        </div>
+
+    </section>
+
+</div>
+
+<script>
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+},{threshold:.15});
+
+document.querySelectorAll(".verse").forEach(v=>observer.observe(v));
+
+const particles=document.getElementById("particles");
+
+for(let i=0;i<140;i++){
+
+const star=document.createElement("span");
+
+star.className="star";
+
+star.style.left=Math.random()*100+"vw";
+star.style.top=Math.random()*100+"vh";
+
+star.style.animationDuration=(2+Math.random()*6)+"s";
+star.style.animationDelay=(Math.random()*5)+"s";
+
+star.style.opacity=Math.random();
+
+particles.appendChild(star);
+
+}
+
+const hearts=document.getElementById("hearts");
+
+const btn=document.getElementById("loveBtn");
+
+btn.addEventListener("click",()=>{
+
+for(let i=0;i<30;i++){
+
+const h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML=Math.random()>.5?"❤":"✨";
+
+h.style.left=(window.innerWidth/2+(Math.random()*240-120))+"px";
+
+h.style.bottom="70px";
+
+h.style.fontSize=(18+Math.random()*20)+"px";
+
+h.style.animationDuration=(4+Math.random()*3)+"s";
+
+hearts.appendChild(h);
+
+setTimeout(()=>h.remove(),7000);
+
+}
+
+});
+
+setInterval(()=>{
+
+const meteor=document.createElement("div");
+
+meteor.style.position="fixed";
+
+meteor.style.width="2px";
+meteor.style.height="120px";
+
+meteor.style.background="linear-gradient(transparent,white)";
+
+meteor.style.left=Math.random()*window.innerWidth+"px";
+
+meteor.style.top="-140px";
+
+meteor.style.transform="rotate(35deg)";
+
+meteor.style.opacity=".8";
+
+meteor.style.pointerEvents="none";
+
+meteor.style.zIndex="5";
+
+meteor.style.transition="transform 2.5s linear, top 2.5s linear, opacity 2.5s";
+
+document.body.appendChild(meteor);
+
+setTimeout(()=>{
+
+meteor.style.top=window.innerHeight+200+"px";
+
+meteor.style.transform="translateX(180px) rotate(35deg)";
+
+meteor.style.opacity="0";
+
+},50);
+
+setTimeout(()=>meteor.remove(),2600);
+
+},5500);
+
+document.addEventListener("click",(e)=>{
+
+for(let i=0;i<10;i++){
+
+const spark=document.createElement("div");
+
+spark.innerHTML="✦";
+
+spark.style.position="fixed";
+
+spark.style.left=e.clientX+"px";
+
+spark.style.top=e.clientY+"px";
+
+spark.style.color="#fff6c4";
+
+spark.style.pointerEvents="none";
+
+spark.style.fontSize=(10+Math.random()*18)+"px";
+
+spark.style.transition="all 1.5s ease";
+
+document.body.appendChild(spark);
+
+setTimeout(()=>{
+
+spark.style.transform=`translate(${(Math.random()-0.5)*180}px,${(Math.random()-0.5)*180}px) scale(0)`;
+
+spark.style.opacity="0";
+
+},30);
+
+setTimeout(()=>spark.remove(),1600);
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
